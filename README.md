@@ -1,6 +1,6 @@
 <h1 align="center">
 Hi 👋 I'm Sharanya Nemade
-</h1>
+</h1> 
 
 <h3 align="center">
 Full Stack .NET Developer | ASP.NET Core MVC | ASP.NET WEB API | C# | React.Js | Angular | MS SQL Server | SSMS 2022 | Dapper Micro-ORM | Entity Framework Core
