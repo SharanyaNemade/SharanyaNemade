@@ -7,7 +7,7 @@ Full Stack .NET Developer | ASP.NET Core MVC | ASP.NET WEB API | C# | React.Js |
 </h3>
 
 <p align="center">
-📍 Mumbai, India • 💼 2.7 Years Experience • 🚀 Passionate about building scalable enterprise applications
+📍 Mumbai, India • 💼 3+ Years Experience • 🚀 Passionate about building scalable enterprise applications
 </p>
 
 <p align="center">
@@ -28,7 +28,7 @@ I believe in writing maintainable, reusable, and production-ready code.
 
 # 💼 Professional Summary
 
-✔ 2.6+ Years of Industry Experience
+✔ 3+ Years of Industry Experience
 
 ✔ Full Stack .NET Development
 
